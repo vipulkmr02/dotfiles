@@ -36,6 +36,11 @@ vim.keymap.set('n', '<leader>\\n', ':tabnext<cr>', opts)
 vim.keymap.set('n', '<leader>\\p', ':tabprev<cr>', opts)
 -- % TABS end %
 
+-- % BUFFERS start %
+vim.keymap.set('n', '<leader>bn', ':bnext<cr>', opts)
+vim.keymap.set('n', '<leader>bp', ':bprev<cr>', opts)
+-- % BUFFERS end %
+
 -- % PLUGINS start %
 vim.keymap.set('n', '<leader>pm', ':Mason<cr>', opts)
 vim.keymap.set('n', '<leader>ptt', ':TroubleToggle<cr>', opts)
@@ -46,7 +51,7 @@ vim.keymap.set('n', '<leader>ptl', ':TroubleToggle loclist<cr>', opts)
 vim.keymap.set('n', '<leader>ptr', ':TroubleRefresh<cr>', opts)
 vim.keymap.set('n', '<leader><F3>', ':NvimTreeToggle<cr>', opts)
 vim.keymap.set('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
-vim.keymap.set('n', '<leader>b', ':Beacon<cr>', opts)
+vim.keymap.set('n', '<leader><F2>', ':Beacon<cr>', opts)
 -- % PLUGINS end %
 
 -- % TELESCOPE start %
@@ -58,8 +63,9 @@ vim.keymap.set('n', '<leader>tt', ':Telescope <cr>', opts)
 -- % TELESCOPE end %
 
 -- % GITSIGNS start %
-vim.keymap.set('n', '<leader>gs', ':Gitsigns stage_hunk<cr>', opts)
-vim.keymap.set('n', '<leader>gs', ':Gitsigns <cr>', opts)
+vim.keymap.set('n', '<leader>Gsh', ':Gitsigns stage_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Gus', ':Gitsigns undo_stage_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Gs', ':Gitsigns <cr>', opts)
 -- % GITSIGNS end %
 
 -- % DAP UI start %
