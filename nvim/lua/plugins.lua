@@ -192,7 +192,7 @@ local function total_lines()
 end
 require('lualine').setup({
 	sections = {
-		lualine_a = { 'windows' },
+		lualine_a = { 'buffers' },
 		lualine_b = { 'diff', 'diagnostics' },
 		lualine_c = { },
 		lualine_x = { },
