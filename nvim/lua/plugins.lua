@@ -61,7 +61,6 @@ require('lazy').setup({
 	{
 		'startup-nvim/startup.nvim',
 		requires = { 'nvim-telescope/telescope.nvim', 'nvim-lua/plenary.nvim' },
-
 	},
 	{
 		'nvim-lualine/lualine.nvim',
@@ -186,14 +185,19 @@ require('lsp')
 require('nvim-treesitter').setup()
 require('settings')
 require('startup').setup()
+
+-- function to show total lines in lualine
+local function total_lines()
+	return vim.api.nvim_buf_line_count(0)
+end
 require('lualine').setup({
 	sections = {
-		lualine_a = { 'mode' },
+		lualine_a = { 'windows' },
 		lualine_b = { 'diff', 'diagnostics' },
-		lualine_c = { 'filename' },
-		lualine_x = { 'encoding', 'filetype' },
-		lualine_y = { 'branch' },
-		lualine_z = { 'location', 'progress' }
+		lualine_c = { },
+		lualine_x = { },
+		lualine_y = { 'branch', 'selectioncount' },
+		lualine_z = { 'location', total_lines }
 	},
 	extensions = { 'mason', 'man', 'lazy', 'fzf', 'fugitive' },
 	options = {
