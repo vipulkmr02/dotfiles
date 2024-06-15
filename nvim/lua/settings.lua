@@ -1,5 +1,5 @@
 TRANSPARENCY = false
-COLORS = 'kanagawa-dragon'
+COLORS = 'deep-space'
 
 vim.cmd("colorscheme "..COLORS)
 tabs = 4
@@ -10,4 +10,5 @@ vim.opt.number = true
 vim.opt.wrap = false
 vim.opt.laststatus = 3
 vim.opt.scrolloff = 4
-vim.cmd('hi FloatBorder guibg=None')
+-- vim.cmd('hi FloatBorder guibg=None')
+-- vim.cmd('hi Normal guibg=None')
