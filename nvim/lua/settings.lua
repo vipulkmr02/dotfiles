@@ -1,5 +1,5 @@
 TRANSPARENCY = false
-COLORS = 'deep-space'
+COLORS = 'default'
 
 vim.cmd("colorscheme "..COLORS)
 tabs = 4
