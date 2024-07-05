@@ -1,0 +1,7 @@
+# BEGIN_KITTY_THEME
+# Cyberpunk Neon
+include current-theme.conf
+# END_KITTY_THEME
+font_family	CommitMono Nerd Font
+font_size 14
+modify_font cell_height +4px
