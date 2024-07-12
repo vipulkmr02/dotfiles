@@ -572,7 +572,13 @@ require("aerial").setup({
 })
 require('telescope').load_extension('aerial')
 require('nvim-tree').setup()
-require('gitsigns').setup()
+require('gitsigns').setup({
+	current_line_blame = true,
+	current_line_blame_opts = {
+		delay = 500,
+		virt_text_pos = 'eol'
+	}
+})
 require('ibl').setup()
 require('nvim-treesitter.configs').setup({
 	ensure_installed = { "html", "javascript", "typescript", "xml" }, -- Add languages as needed

@@ -63,11 +63,13 @@ vim.keymap.set('n', '<leader>tt', ':Telescope <cr>', opts)
 -- % TELESCOPE end %
 
 -- % GITSIGNS start %
-vim.keymap.set('n', '<leader>Gsh', ':Gitsigns stage_hunk<cr>', opts)
-vim.keymap.set('n', '<leader>Gus', ':Gitsigns undo_stage_hunk<cr>', opts)
-vim.keymap.set('n', '<leader>Gs', ':Gitsigns <cr>', opts)
+vim.keymap.set({'n', 'v'}, '<leader>Ghs', ':Gitsigns stage_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Gbs', ':Gitsigns stage_buffer<cr>', opts)
+vim.keymap.set('n', '<leader>Ghu', ':Gitsigns undo_stage_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Ghn', ':Gitsigns next_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Ghp', ':Gitsigns prev_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>GhP', ':Gitsigns preview_hunk<cr>', opts)
+vim.keymap.set('n', '<leader>Gtb', ':Gitsigns toggle_current_line_blame<cr>', opts)
+vim.keymap.set('n', '<leader>Gts', ':Gitsigns toggle_signs<cr>', opts)
+vim.keymap.set('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 -- % GITSIGNS end %
-
--- % DAP UI start %
--- % DAP UI end %
-
