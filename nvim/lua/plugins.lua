@@ -184,7 +184,6 @@ require('nvim-surround').setup()
 require('lsp')
 require('nvim-treesitter').setup()
 require('settings')
-require('startup').setup()
 
 -- function to show total lines in lualine
 local function total_lines()
@@ -192,7 +191,7 @@ local function total_lines()
 end
 require('lualine').setup({
 	sections = {
-		lualine_a = { 'buffers' },
+		lualine_a = { 'filename' },
 		lualine_b = { 'diff', 'diagnostics' },
 		lualine_c = { },
 		lualine_x = { },
