@@ -45,9 +45,30 @@ cmp.setup({
 	},
 })
 
-lsp_zero.set_sign_icons({
+local lsp_no_icons = {
+  error = '',
+  warn = '',
+  hint = '',
+  info = ''
+}
+local lsp_icons = {
   error = ' ',
   warn = ' ',
   hint = '⚑ ',
   info = ' '
-})
+}
+
+local enable_lsp_icons = true
+
+local function lsp_toggle_icons()
+	if enable_lsp_icons then
+		lsp_zero.set_sign_icons(lsp_icons)
+		enable_lsp_icons = false
+	else
+		lsp_zero.set_sign_icons(lsp_no_icons)
+		enable_lsp_icons = true
+	end
+end
+
+lsp_toggle_icons()
+vim.api.nvim_create_user_command("LspToggleIcons", lsp_toggle_icons, { nargs = 0 })
