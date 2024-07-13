@@ -200,8 +200,10 @@ require('lualine').setup({
 	},
 	extensions = { 'mason', 'man', 'lazy', 'fzf', 'fugitive' },
 	options = {
-		component_separators = { left = '\\', right = '\\' },
-		section_separators = { left = '', right = '' },
+		-- component_separators = { left = '\\', right = '\\' },
+		-- section_separators = { left = '', right = '' },
+		component_separators = { left = '', right = '' },
+		section_separators = { left = '', right = ''},
 	}
 })
 require('tabnine').setup({
