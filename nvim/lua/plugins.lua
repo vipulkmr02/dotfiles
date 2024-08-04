@@ -48,6 +48,7 @@ require('lazy').setup({
 		dependencies = { "nvim-lua/plenary.nvim" }
 	},
 	"DanilaMihailov/beacon.nvim",
+	"folke/trouble.nvim",
 
 	-- COLORS
 	'folke/tokyonight.nvim',
@@ -55,7 +56,6 @@ require('lazy').setup({
 	'projekt0n/github-nvim-theme',
 	{ 'rose-pine/neovim', name = 'rose-pine-colorscheme' },
 	'rafi/awesome-vim-colorschemes',
-	{ 'rktjmp/lush.nvim' },
 
 	-- UI
 	{
@@ -200,8 +200,11 @@ require('lualine').setup({
 	},
 	extensions = { 'mason', 'man', 'lazy', 'fzf', 'fugitive' },
 	options = {
+		-- Slanting
 		-- component_separators = { left = '', right = '' },
 		-- section_separators = { left = '', right = '' },
+
+		-- Pointed
 		component_separators = { left = '', right = '' },
 		section_separators = { left = '', right = ''},
 	}
@@ -597,5 +600,5 @@ vim.keymap.set('n', '<leader>1', function() hp:list():select(1) end, opts)
 vim.keymap.set('n', '<leader>2', function() hp:list():select(2) end, opts)
 vim.keymap.set('n', '<leader>3', function() hp:list():select(3) end , opts)
 vim.keymap.set('n', '<leader>4', function() hp:list():select(4) end, opts)
-vim.keymap.set("n", "<C-e>", function() hp.ui:toggle_quick_menu(hp:list()) end)
+vim.keymap.set("n", "<leader>e", function() hp.ui:toggle_quick_menu(hp:list()) end)
 require("dap-config")
