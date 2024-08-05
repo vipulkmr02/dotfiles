@@ -1,4 +1,3 @@
-TRANSPARENCY = false
 COLORS='kanagawa-dragon'
 
 vim.cmd("colorscheme "..COLORS)
