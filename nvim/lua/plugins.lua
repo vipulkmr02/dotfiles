@@ -211,10 +211,9 @@ require('tabnine').setup({
 })
 require('nvim-tree').setup()
 require('gitsigns').setup({
-	current_line_blame = true,
 	current_line_blame_opts = {
-		delay = 500,
-		virt_text_pos = 'eol'
+		delay = 250,
+		virt_text_pos = 'right_align'
 	}
 })
 
