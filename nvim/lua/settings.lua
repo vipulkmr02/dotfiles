@@ -1,7 +1,7 @@
 COLORS='kanagawa-dragon'
 
 vim.cmd("colorscheme "..COLORS)
-tabs = 4
+local tabs = 4
 vim.opt.tabstop = tabs
 vim.opt.shiftwidth = tabs
 vim.opt.relativenumber = true

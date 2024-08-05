@@ -217,6 +217,7 @@ require('gitsigns').setup({
 		virt_text_pos = 'eol'
 	}
 })
+require("trouble").setup()
 require('ibl').setup()
 require('nvim-treesitter.configs').setup({
 	ensure_installed = { "html", "javascript", "typescript", "xml" }, -- Add languages as needed
@@ -229,6 +230,7 @@ require('nvim-treesitter.configs').setup({
 })
 local hp = require("harpoon")
 hp:setup()
+local opts = { noremap = true, silent = true }
 vim.keymap.set('n', '<leader>a', function() hp:list():add() end, opts)
 vim.keymap.set('n', '<leader>1', function() hp:list():select(1) end, opts)
 vim.keymap.set('n', '<leader>2', function() hp:list():select(2) end, opts)
