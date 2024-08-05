@@ -8,3 +8,4 @@ dest["tmux.conf"]=~/
 hidden["zshrc"]=1
 hidden["vimrc"]=1
 hidden["tmux.conf"]=1
+dest["kitty"]=$CNFG
