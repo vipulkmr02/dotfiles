@@ -217,7 +217,12 @@ require('gitsigns').setup({
 		virt_text_pos = 'eol'
 	}
 })
-require("trouble").setup()
+
+require("trouble").setup({
+	auto_open = true,
+	auto_preview = false
+})
+
 require('ibl').setup()
 require('nvim-treesitter.configs').setup({
 	ensure_installed = { "html", "javascript", "typescript", "xml" }, -- Add languages as needed

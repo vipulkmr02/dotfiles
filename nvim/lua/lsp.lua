@@ -1,3 +1,5 @@
+vim.diagnostic.config({ update_in_insert = true })
+
 local lsp_zero = require('lsp-zero')
 
 lsp_zero.on_attach(function(client, bufnr)
