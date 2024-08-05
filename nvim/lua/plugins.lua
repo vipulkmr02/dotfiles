@@ -21,7 +21,8 @@ require('lazy').setup({
 	{ 'L3MON4D3/LuaSnip' },
 	{
 		'folke/trouble.nvim',
-		dependencies = 'nvim-tree/nvim-web-devicons'
+		dependencies = 'nvim-tree/nvim-web-devicons',
+		cmd = 'Trouble'
 	},
 	{
 		'nvim-telescope/telescope.nvim',
@@ -48,7 +49,6 @@ require('lazy').setup({
 		dependencies = { "nvim-lua/plenary.nvim" }
 	},
 	"DanilaMihailov/beacon.nvim",
-	"folke/trouble.nvim",
 
 	-- COLORS
 	'folke/tokyonight.nvim',

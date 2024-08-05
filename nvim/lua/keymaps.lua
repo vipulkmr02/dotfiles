@@ -1,5 +1,5 @@
 vim.g.mapleader = ' '
-opts = { noremap = true, silent = true }
+local opts = { noremap = true, silent = true }
 
 -- % EDITOR starts %
 vim.keymap.set('n', '<leader>w', ':write<cr>', opts)
@@ -43,11 +43,11 @@ vim.keymap.set('n', '<leader>bp', ':bprev<cr>', opts)
 
 -- % PLUGINS start %
 vim.keymap.set('n', '<leader>pm', ':Mason<cr>', opts)
-vim.keymap.set('n', '<leader>ptt', ':TroubleToggle<cr>', opts)
-vim.keymap.set('n', '<leader>ptw', ':TroubleToggle workleader_diagnostics<cr>', opts)
-vim.keymap.set('n', '<leader>ptd', ':TroubleToggle document_diagnostics<cr>', opts)
-vim.keymap.set('n', '<leader>ptq', ':TroubleToggle quickfix<cr>', opts)
-vim.keymap.set('n', '<leader>ptl', ':TroubleToggle loclist<cr>', opts)
+vim.keymap.set('n', '<leader>Tt', ':Trouble<cr>', opts)
+vim.keymap.set('n', '<leader>Tw', ':Trouble workleader_diagnostics<cr>', opts)
+vim.keymap.set('n', '<leader>Td', ':Trouble document_diagnostics<cr>', opts)
+vim.keymap.set('n', '<leader>Tq', ':Trouble quickfix<cr>', opts)
+vim.keymap.set('n', '<leader>Tl', ':Trouble loclist<cr>', opts)
 vim.keymap.set('n', '<leader>ptr', ':TroubleRefresh<cr>', opts)
 vim.keymap.set('n', '<leader><F3>', ':NvimTreeToggle<cr>', opts)
 vim.keymap.set('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
