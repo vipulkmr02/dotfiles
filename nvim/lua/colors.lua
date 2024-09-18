@@ -1,4 +1,4 @@
-local theme = 'gotham'
+local theme = 'kanagawa-dragon'
 local borderBGclean = true
 
 local function changeColors(color)

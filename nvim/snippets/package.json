@@ -1,0 +1,15 @@
+{
+    "name": "Snippets for nvim",
+    "contributes": {
+        "snippets": [
+            {
+                "language": "python",
+                "path": "./python.json"
+            },
+            {
+                "language": "c++",
+                "path": "./cpp.json"
+            }
+        ]
+    }
+}

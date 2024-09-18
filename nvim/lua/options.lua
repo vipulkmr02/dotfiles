@@ -1,17 +1,43 @@
+-- Global options
+vim.g.have_nerd_font = true
+
 local opt = vim.opt
-local global = vim.g
 local tabs = 4
 
-global.mapleader = ' '
 opt.expandtab = true
 opt.laststatus = 3
 opt.number = true
 opt.relativenumber = true
 opt.scrolloff = 4
+
 opt.shiftwidth = tabs
-opt.syntax = "on"
 opt.tabstop = tabs
+opt.softtabstop = tabs
+opt.smartindent = true
+
+opt.syntax = "on"
 opt.wrap = false
 opt.inccommand = "split"
-opt.ruler = true
 
+opt.backup = false
+opt.swapfile = false
+
+opt.hlsearch = true
+opt.incsearch = true
+
+opt.termguicolors = true
+opt.ignorecase = true
+opt.smartcase = true
+opt.showmode = false
+
+opt.undofile = true
+opt.breakindent = true
+opt.updatetime = 1000
+
+opt.splitright = true
+opt.splitbelow = true
+opt.cmdheight = 1
+opt.cmdwinheight = 5
+
+opt.list = true
+opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }

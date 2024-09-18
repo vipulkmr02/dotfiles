@@ -1,0 +1,19 @@
+{
+    "function": {
+        "prefix": "def",
+        "body": [
+            "def $1($2):",
+            "\t#Your Code Here",
+            "\t$0"
+        ]
+    },
+    "class": {
+        "prefix": "class",
+        "body": [
+            "class $1:",
+            "\tdef __init__(self, $2):",
+            "\t\t#Your Code Here",
+            ""
+        ]
+    }
+}

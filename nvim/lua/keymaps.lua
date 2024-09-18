@@ -1,22 +1,22 @@
 local setMap = vim.keymap.set
-vim.g.mapleader = ' '
 local opts = { noremap = true, silent = true }
 
+setMap({'n', 'v'}, '<Space>', '<Nop>')
 -- % EDITOR starts %
 setMap('n', '<leader>w', ':write<cr>', opts)
-setMap('n', '<leader>e', ':edit ', opts)
 setMap('n', '<leader>q', ':quit<cr>', opts)
 setMap('n', '<leader>Q', ':quit!<cr>', opts)
-setMap({'n', 'i', 'v'}, '<M-;>', '<ESC>', opts)
+setMap({ 'n', 'i', 'v' }, '<M-;>', '<ESC>', opts)
 setMap('n', '<leader>s', '<c-w>', opts)
-setMap('n', '<leader>r', ':source ~/.config/nvim/init.lua<cr>', opts)
+setMap('n', '<leader>r', ':so ~/.config/nvim/init.lua<cr>', opts)
 setMap('n', '<leader>N', ':nohl<cr>', opts)
 setMap('n', '<leader>E', ':Ex<cr>', opts)
 setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<leader><space>', '@', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
-setMap
+setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymaps move selected block down & also re-indents them
+setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymaps move selected block up & also re-indents them
 -- % EDITOR ends %
 
 -- % SPLITS start %
@@ -65,7 +65,7 @@ setMap('n', '<leader>tt', ':Telescope <cr>', opts)
 -- % TELESCOPE end %
 
 -- % GITSIGNS start %
-setMap({'n', 'v'}, '<leader>Ghs', ':Gitsigns stage_hunk<cr>', opts)
+setMap({ 'n', 'v' }, '<leader>Ghs', ':Gitsigns stage_hunk<cr>', opts)
 setMap('n', '<leader>Gbs', ':Gitsigns stage_buffer<cr>', opts)
 setMap('n', '<leader>Ghu', ':Gitsigns undo_stage_hunk<cr>', opts)
 setMap('n', '<leader>Ghn', ':Gitsigns next_hunk<cr>', opts)
@@ -75,3 +75,8 @@ setMap('n', '<leader>Gtb', ':Gitsigns toggle_current_line_blame<cr>', opts)
 setMap('n', '<leader>Gts', ':Gitsigns toggle_signs<cr>', opts)
 setMap('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 -- % GITSIGNS end %
+
+
+-- % MY FUNCTIONS start %
+setMap('n', '<leader><F1>', ':lua minimalEditor()<CR>', opts)
+-- % MY FUNCTIONS end %
