@@ -30,7 +30,6 @@ return {
                 sources = cmp.config.sources({
                     { name = 'nvim_lsp' },
                     { name = 'luasnip' },
-                    -- { name = 'vsnip' },
                 }),
                 mapping = cmp.mapping.preset.insert({
                     ['<Tab>'] = cmp_action.luasnip_supertab(),

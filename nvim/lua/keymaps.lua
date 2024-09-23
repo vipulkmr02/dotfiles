@@ -78,5 +78,5 @@ setMap('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 
 
 -- % MY FUNCTIONS start %
-setMap('n', '<leader><F1>', ':lua minimalEditor()<CR>', opts)
+setMap('n', '<leader><F1>', ':lua minimal<CR>', opts)
 -- % MY FUNCTIONS end %

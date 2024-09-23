@@ -17,7 +17,7 @@ return {
                     'jsonls',
                     'emmet_ls',
                     'bashls',
-                    'pylsp'
+                    'ruff'
                 },
                 handlers = {
                     function(server_name)
