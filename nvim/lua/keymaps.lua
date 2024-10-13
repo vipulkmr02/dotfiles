@@ -15,6 +15,7 @@ setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<leader><space>', '@', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
+setMap('n', '<M-t>', ':term bash<CR>', opts)
 setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymaps move selected block down & also re-indents them
 setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymaps move selected block up & also re-indents them
 -- % EDITOR ends %

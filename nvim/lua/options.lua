@@ -1,8 +1,9 @@
--- Global options
-vim.g.have_nerd_font = true
-
 local opt = vim.opt
 local tabs = 4
+
+-- Global options
+vim.g.have_nerd_font = true
+vim.g.netrw_banner = false
 
 opt.expandtab = true
 opt.laststatus = 3
@@ -20,7 +21,7 @@ opt.wrap = false
 opt.inccommand = "split"
 
 opt.backup = false
-opt.swapfile = false
+opt.swapfile = true
 
 opt.hlsearch = true
 opt.incsearch = true
@@ -41,3 +42,4 @@ opt.cmdwinheight = 5
 
 opt.list = true
 opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
+opt.linebreak = true

@@ -1,4 +1,4 @@
-local theme = 'tokyonight-night'
+local theme = 'github_dark_high_contrast'
 local borderBGclean = true
 
 local function changeColors(color)
