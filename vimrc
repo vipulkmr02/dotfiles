@@ -1,5 +1,3 @@
-" Options
-let mapleader=" "
 let g:netrw_banner=0
 
 " Commands
@@ -12,6 +10,7 @@ set relativenumber
 set number
 syntax on
 
+let mapleader=" "
 
 " normal
 nnoremap <leader>s <c-w>
