@@ -8,12 +8,11 @@ setMap('n', '<leader>q', ':quit<cr>', opts)
 setMap('n', '<leader>Q', ':quit!<cr>', opts)
 setMap({ 'n', 'i', 'v' }, '<M-;>', '<ESC>', opts)
 setMap('n', '<leader>s', '<c-w>', opts)
-setMap('n', '<leader>r', ':so ~/.config/nvim/init.lua<cr>', opts)
+setMap('n', '<leader>r', ':so $MYNVIMRC<cr>', opts)
 setMap('n', '<leader>N', ':nohl<cr>', opts)
 setMap('n', '<leader>E', ':Ex<cr>', opts)
 setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
-setMap('n', '<leader><space>', '@', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
 setMap('n', '<M-t>', ':term bash<CR>', opts)
 setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymaps move selected block down & also re-indents them
@@ -34,23 +33,23 @@ setMap('n', '<leader>H', '<c-w>H', opts)
 -- % SPLITS end %
 
 -- % TABS start %
-setMap('n', '<leader>\\N', ':tabnew<cr>', opts)
-setMap('n', '<leader>\\n', ':tabnext<cr>', opts)
-setMap('n', '<leader>\\p', ':tabprev<cr>', opts)
+setMap('n', '<leader><leader><leader>', ':tabnew<cr>', opts)
+setMap('n', '<leader><leader>.', ':tabnext<cr>', opts)
+setMap('n', '<leader><leader>,', ':tabprev<cr>', opts)
 -- % TABS end %
 
 -- % BUFFERS start %
-setMap('n', '<leader>bn', ':bnext<cr>', opts)
-setMap('n', '<leader>bp', ':bprev<cr>', opts)
+setMap('n', '<leader>b.', ':bnext<cr>', opts)
+setMap('n', '<leader>b,', ':bprev<cr>', opts)
+setMap('n', '<leader>bd', ':bd<cr>', opts)
+setMap('n', '<leader>bD', ':bd!<cr>', opts)
+setMap('n', '<leader>bp', ':BufferLinePick<cr>', opts)
+
 -- % BUFFERS end %
 
 -- % PLUGINS start %
 setMap('n', '<leader>pm', ':Mason<cr>', opts)
 setMap('n', '<leader>Tt', ':Trouble<cr>', opts)
-setMap('n', '<leader>Tw', ':Trouble workleader_diagnostics<cr>', opts)
-setMap('n', '<leader>Td', ':Trouble document_diagnostics<cr>', opts)
-setMap('n', '<leader>Tq', ':Trouble quickfix<cr>', opts)
-setMap('n', '<leader>Tl', ':Trouble loclist<cr>', opts)
 setMap('n', '<leader>ptr', ':TroubleRefresh<cr>', opts)
 setMap('n', '<leader><F3>', ':NvimTreeToggle<cr>', opts)
 setMap('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
@@ -61,7 +60,8 @@ setMap('n', '<leader><F2>', ':Beacon<cr>', opts)
 setMap('n', '<leader>tf', ':Telescope find_files<cr>', opts)
 setMap('n', '<leader>tg', ':Telescope live_grep<cr>', opts)
 setMap('n', '<leader>tb', ':Telescope buffers<cr>', opts)
-setMap('n', '<leader>ta', ':Telescope aerial<cr>', opts)
+setMap('n', '<leader>ta', ':Telescope lsp_document_symbols<cr>', opts)
+setMap('n', '<leader>td', ':Telescope diagnostics<cr>', opts)
 setMap('n', '<leader>tt', ':Telescope <cr>', opts)
 -- % TELESCOPE end %
 
@@ -77,7 +77,3 @@ setMap('n', '<leader>Gts', ':Gitsigns toggle_signs<cr>', opts)
 setMap('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 -- % GITSIGNS end %
 
-
--- % MY FUNCTIONS start %
-setMap('n', '<leader><F1>', ':lua minimal<CR>', opts)
--- % MY FUNCTIONS end %

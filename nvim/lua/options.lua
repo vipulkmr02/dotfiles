@@ -4,12 +4,14 @@ local tabs = 4
 -- Global options
 vim.g.have_nerd_font = true
 vim.g.netrw_banner = false
+vim.g.notes_mode = false
 
 opt.expandtab = true
 opt.laststatus = 3
 opt.number = true
 opt.relativenumber = true
 opt.scrolloff = 4
+opt.autoread = true
 
 opt.shiftwidth = tabs
 opt.tabstop = tabs
@@ -29,7 +31,7 @@ opt.incsearch = true
 opt.termguicolors = true
 opt.ignorecase = true
 opt.smartcase = true
-opt.showmode = false
+opt.showmode = true
 
 opt.undofile = true
 opt.breakindent = true

@@ -12,13 +12,15 @@ return {
                 ensure_installed = {
                     'angularls',
                     'lua_ls',
-                    'tsserver',
+                    'vtsls',
                     'html',
                     'cssls',
+                    'somesass_ls',
                     'jsonls',
                     'emmet_ls',
                     'bashls',
-                    'ruff'
+                    'ruff',
+                    'typos_lsp'
                 },
                 handlers = {
                     function(server_name)
