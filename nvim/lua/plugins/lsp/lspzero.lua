@@ -24,7 +24,9 @@ return {
     config = function()
       local cmp = require('cmp')
       local cmp_action = require('lsp-zero').cmp_action()
-      require('luasnip.loaders.from_vscode').lazy_load()
+      require('luasnip.loaders.from_vscode').lazy_load({
+        paths = { vim.fn.stdpath('config') .. '/snippets/' }
+      })
 
       cmp.setup({
         window = {
@@ -79,7 +81,7 @@ return {
         vim.keymap.set('n', 'gs', vim.lsp.buf.signature_help, opts)
         vim.keymap.set('n', '<leader>R', vim.lsp.buf.rename, opts)
         vim.keymap.set({ 'n', 'x' }, '<F3>', '<cmd>lua vim.lsp.buf.format({async = true})<cr>', opts)
-        vim.keymap.set('n', 'ga', vim.lsp.buf.code_action, opts)
+        vim.keymap.set('n', '<F4>', vim.lsp.buf.code_action, opts)
         vim.keymap.set('n', '<leader>D', '<cmd>Telescope diagnostic bufnr=0<cr>', opts)
         vim.keymap.set('n', '<leader>d', vim.diagnostic.open_float, opts)
       end
