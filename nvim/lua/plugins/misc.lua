@@ -1,14 +1,12 @@
 return {
   { 'DanilaMihailov/beacon.nvim' },
   { 'nacro90/numb.nvim' },
-  {
-    'stevearc/dressing.nvim',
-    opts = {},
-  },
+  { 'stevearc/dressing.nvim' },
   -- Color Schemes
-  { 'folke/tokyonight.nvim' },
   { 'rebelot/kanagawa.nvim' },
   { 'projekt0n/github-nvim-theme' },
-  { 'catppuccin/nvim' }
+  { 'Mofiqul/adwaita.nvim' }
+  -- { 'catppuccin/nvim' },
+  -- { 'folke/tokyonight.nvim' },
   -- { 'sainnhe/gruvbox-material' }
 }

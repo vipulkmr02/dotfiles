@@ -1,10 +1,10 @@
-vim.g.mapleader = ' '
-vim.g.maplocalleader = ' '
-
 require('options')
 require('lazy-installer')
-require('lazy').setup('plugins')
+require('lazy').setup({ { import = 'plugins' }, { import = 'plugins.lsp' } })
 require('keymaps')
-require('colors')
 require('lspconfigs')
 require('functions')
+require('autocmds')
+require('colors')
+
+SetThemeWT(Global.colors_name)

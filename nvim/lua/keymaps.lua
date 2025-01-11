@@ -14,9 +14,10 @@ setMap('n', '<leader>E', ':Ex<cr>', opts)
 setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
+setMap('n', '<leader>rnu', ':set rnu', opts)
 setMap('n', '<M-t>', ':term bash<CR>', opts)
-setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymaps move selected block down & also re-indents them
-setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymaps move selected block up & also re-indents them
+setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymap move selected block down & also re-indents them
+setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymap move selected block up & also re-indents them
 -- % EDITOR ends %
 
 -- % SPLITS start %
@@ -33,9 +34,9 @@ setMap('n', '<leader>H', '<c-w>H', opts)
 -- % SPLITS end %
 
 -- % TABS start %
-setMap('n', '<leader><leader><leader>', ':tabnew<cr>', opts)
-setMap('n', '<leader><leader>.', ':tabnext<cr>', opts)
-setMap('n', '<leader><leader>,', ':tabprev<cr>', opts)
+setMap('n', '<leader><space>\\', ':tabnew<cr>', opts)
+setMap('n', '<leader><space>.', ':tabnext<cr>', opts)
+setMap('n', '<leader><space>,', ':tabprev<cr>', opts)
 -- % TABS end %
 
 -- % BUFFERS start %
@@ -49,7 +50,7 @@ setMap('n', '<leader>bp', ':BufferLinePick<cr>', opts)
 
 -- % PLUGINS start %
 setMap('n', '<leader>pm', ':Mason<cr>', opts)
-setMap('n', '<leader>Tt', ':Trouble<cr>', opts)
+setMap('n', '<leader>ptt', ':Trouble<cr>', opts)
 setMap('n', '<leader>ptr', ':TroubleRefresh<cr>', opts)
 setMap('n', '<leader><F3>', ':NvimTreeToggle<cr>', opts)
 setMap('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
@@ -57,7 +58,7 @@ setMap('n', '<leader><F2>', ':Beacon<cr>', opts)
 -- % PLUGINS end %
 
 -- % TELESCOPE start %
-setMap('n', '<leader>tf', ':Telescope find_files<cr>', opts)
+-- setMap('n', '<leader>tf', ':Telescope find_files<cr>', opts)
 setMap('n', '<leader>tg', ':Telescope live_grep<cr>', opts)
 setMap('n', '<leader>tb', ':Telescope buffers<cr>', opts)
 setMap('n', '<leader>ta', ':Telescope lsp_document_symbols<cr>', opts)

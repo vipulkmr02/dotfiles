@@ -1,13 +1,8 @@
-local theme = 'kanagawa-dragon'
-local borderBGclean = true
-
-local function changeColors(color)
+function SetThemeWT(color)
     vim.cmd("colorscheme " .. color)
-    if borderBGclean then
+    if vim.g.borderBGclean then
         vim.cmd('hi FloatBorder guibg=None')
         vim.cmd('hi Float guibg=None')
         vim.cmd('hi TelescopeBorder guibg=None')
     end
 end
-
-changeColors(theme)

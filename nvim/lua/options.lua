@@ -1,47 +1,63 @@
-local opt = vim.opt
-local tabs = 4
+Global = vim.g
+Option = vim.opt
+Tabs = 4
 
 -- Global options
-vim.g.have_nerd_font = true
-vim.g.netrw_banner = false
-vim.g.notes_mode = false
+-- -- Appearance
+Global.colors_name = 'adwaita'
+Global.adwaita_darker = true     -- for darker version
+Global.adwaita_transparent = true -- makes the background transparent
+Global.borderBGclean = true
+Global.have_nerd_font = true
+Global.netrw_banner = false
+Global.notes_mode = false
+Global.autoread = true
+Global.mapleader = ' '
+Global.maplocalleader = ' '
 
-opt.expandtab = true
-opt.laststatus = 3
-opt.number = true
-opt.relativenumber = true
-opt.scrolloff = 4
-opt.autoread = true
+-- !! Global options
 
-opt.shiftwidth = tabs
-opt.tabstop = tabs
-opt.softtabstop = tabs
-opt.smartindent = true
+Option.expandtab = false -- 'expandtab' converts tabs to spaces
+Option.laststatus = 3
+Option.number = true
+Option.relativenumber = true
+Option.scrolloff = 4
 
-opt.syntax = "on"
-opt.wrap = false
-opt.inccommand = "split"
+Option.shiftwidth = Tabs
+Option.tabstop = Tabs
+Option.softtabstop = Tabs
+Option.smartindent = true
+Option.spell = true
+Option.spelllang = "en_us"
 
-opt.backup = false
-opt.swapfile = true
+Option.syntax = "on"
+Option.wrap = false
+Option.inccommand = "split"
 
-opt.hlsearch = true
-opt.incsearch = true
+Option.backup = false
+Option.swapfile = true
 
-opt.termguicolors = true
-opt.ignorecase = true
-opt.smartcase = true
-opt.showmode = true
+Option.hlsearch = true
+Option.incsearch = true
 
-opt.undofile = true
-opt.breakindent = true
-opt.updatetime = 1000
+Option.termguicolors = true
+Option.ignorecase = true
+Option.smartcase = true
+Option.showmode = true
 
-opt.splitright = true
-opt.splitbelow = true
-opt.cmdheight = 1
-opt.cmdwinheight = 5
+Option.undofile = true
+Option.breakindent = true
+Option.updatetime = 1000
 
-opt.list = true
-opt.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
-opt.linebreak = true
+Option.splitright = true
+Option.splitbelow = true
+Option.cmdheight = 1
+Option.cmdwinheight = 5
+
+Option.list = true
+Option.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
+Option.linebreak = true
+
+Option.timeoutlen = 500
+Option.lazyredraw = true
+Option.fillchars="eob:·"

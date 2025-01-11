@@ -21,8 +21,15 @@ return {
         },
         separator_style = "thick",
         themable = true,
-        numbers = "raise",
-        diagnostics = "nvim_lsp | coc",
+        numbers = "ordinal",
+        -- diagnostics = "nvim_lsp",
+        -- diagnostics_update_in_insert = "true",
+        color_icons = true,
+        hover = {
+            enabled = true,
+            delay = 200,
+            reveal = {'close'}
+        }
       }
     })
   end

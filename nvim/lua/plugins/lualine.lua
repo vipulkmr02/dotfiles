@@ -14,7 +14,16 @@ return { {
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
     },
-    extensions = { 'trouble', 'mason', 'man', 'lazy', 'fzf', 'fugitive', 'nvim-dap-ui' },
+    extensions = {
+      'trouble',
+      'quickfix',
+      'mason',
+      'man',
+      'lazy',
+      'fzf',
+      'fugitive',
+      'nvim-dap-ui'
+    },
     options = {
       -- Circular
       -- component_separators = { left = '|', right = '|' },
