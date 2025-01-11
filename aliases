@@ -17,3 +17,4 @@ alias mntwin="sudo mount -t ntfs /dev/nvme0n1p5 /mnt/win10 -ouid=1000,gid=1000,m
 alias glow="glow -p"
 alias erc="$EDITOR ~/.zshrc; omz reload"
 alias alssrch="alias | fzf | xargs echo "
+alias ls=exa

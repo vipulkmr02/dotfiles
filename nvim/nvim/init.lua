@@ -1,0 +1,10 @@
+require('options')
+require('lazy-installer')
+require('lazy').setup({ { import = 'plugins' }, { import = 'plugins.lsp' } })
+require('keymaps')
+require('lspconfigs')
+require('functions')
+require('autocmds')
+require('colors')
+
+SetThemeWT(Global.colors_name)

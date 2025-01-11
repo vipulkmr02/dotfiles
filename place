@@ -8,8 +8,6 @@ fi
 CONFIGS=("$@")
 source dest
 
-
-
 for conf in "${CONFIGS[@]}"; do
 	if [[ "dest" == conf || "place" == conf ]]; then
 		echo "Skipping ${conf}"
@@ -29,7 +27,7 @@ for conf in "${CONFIGS[@]}"; do
 			cp $opts "${conf}" "${dest[$conf]}"
 		fi
 	else
-		echo "File ${config} not found"
+		echo "File ${conf} not found"
 	fi
 done
 

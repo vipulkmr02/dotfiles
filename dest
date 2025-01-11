@@ -1,11 +1,14 @@
 declare -A dest hidden
 CNFG=~/.config/
+ETC=~/etc/
 dest["nvim"]=$CNFG
 dest["i3"]=$CNFG
 dest["vimrc"]=~/
 dest["zshrc"]=~/
 dest["tmux.conf"]=~/
+dest["fish"]=$CNFG
 hidden["zshrc"]=1
 hidden["vimrc"]=1
 hidden["tmux.conf"]=1
 dest["kitty"]=$CNFG
+dest["pacman.conf"]=$ETC
