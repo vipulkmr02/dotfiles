@@ -22,14 +22,27 @@ end
 vim.keymap.set('n', '<leader>fmn', ':lua NotesMode()<CR>', { silent = true })
 
 function EditConfig()
-  vim.cmd([[set autochdir]])
   vim.cmd([[edit $MYNVIMRC]])
 end
 
 vim.keymap.set('n', '<leader>fe', ':lua EditConfig()<CR>', { silent = true })
 
 function HideLualine() require('lualine').hide() end
+
 vim.keymap.set('n', '<leader>fhl', ':lua HideLualine()<CR>', { silent = true })
 
 function UnHideLualine() require('lualine').hide({ unhide = true }) end
+
 vim.keymap.set('n', '<leader>fsl', ':lua UnHideLualine()<CR>', { silent = true })
+
+function SetThemeWT(color)
+  vim.cmd("colorscheme " .. color)
+  if vim.g.borderBGclean then
+    vim.cmd('hi FloatBorder guibg=None')
+    vim.cmd('hi Float guibg=None')
+    vim.cmd('hi TelescopeBorder guibg=None')
+  end
+  if vim.g.noBG then
+    vim.cmd('hi Normal guibg=None')
+  end
+end

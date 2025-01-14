@@ -5,8 +5,8 @@ return {
   -- Color Schemes
   { 'rebelot/kanagawa.nvim' },
   { 'projekt0n/github-nvim-theme' },
-  { 'Mofiqul/adwaita.nvim' }
+  { 'Mofiqul/adwaita.nvim' },
   -- { 'catppuccin/nvim' },
-  -- { 'folke/tokyonight.nvim' },
+  { 'folke/tokyonight.nvim' },
   -- { 'sainnhe/gruvbox-material' }
 }

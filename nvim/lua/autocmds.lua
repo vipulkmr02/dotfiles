@@ -2,7 +2,6 @@
 -- Autocmds: keep all autocmds here
 
 vim.api.nvim_create_autocmd("FileType", {
-  -- TODO: This autocmd is not worikng
     pattern =  {"trouble" },
     callback = function()
       vim.o.relativenumber = true

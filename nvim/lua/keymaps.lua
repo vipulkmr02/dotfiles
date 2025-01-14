@@ -54,7 +54,6 @@ setMap('n', '<leader>ptt', ':Trouble<cr>', opts)
 setMap('n', '<leader>ptr', ':TroubleRefresh<cr>', opts)
 setMap('n', '<leader><F3>', ':NvimTreeToggle<cr>', opts)
 setMap('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
-setMap('n', '<leader><F2>', ':Beacon<cr>', opts)
 -- % PLUGINS end %
 
 -- % TELESCOPE start %
