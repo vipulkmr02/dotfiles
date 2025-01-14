@@ -7,6 +7,7 @@ return {
   { 'projekt0n/github-nvim-theme' },
   { 'Mofiqul/adwaita.nvim' },
   -- { 'catppuccin/nvim' },
-  { 'folke/tokyonight.nvim' },
+  -- { 'rose-pine/nvim', as='rose-pine' },
+  -- { 'folke/tokyonight.nvim' },
   -- { 'sainnhe/gruvbox-material' }
 }

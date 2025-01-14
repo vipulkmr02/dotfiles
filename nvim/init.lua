@@ -4,7 +4,7 @@ Tabs = 4
 
 -- Global options
 -- Appearance
-Global.colors_name = 'evening'
+Global.colors_name = 'kanagawa'
 Global.adwaita_darker = false     -- for darker version
 Global.adwaita_transparent = true -- makes the background transparent
 Global.borderBGclean = true
@@ -60,7 +60,7 @@ Option.linebreak = true
 Option.timeoutlen = 500
 Option.lazyredraw = true
 Option.fillchars="eob:·"
-
+Option.laststatus = 3
 
 -- checkpoint requires
 require('lazy-installer')
@@ -71,4 +71,3 @@ require('functions')
 require('autocmds')
 
 SetThemeWT(Global.colors_name)
-Option.laststatus = 3
