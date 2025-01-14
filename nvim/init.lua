@@ -1,7 +1,6 @@
 Global = vim.g
 Option = vim.opt
 Tabs = 4
-
 -- Global options
 -- Appearance
 Global.colors_name = 'kanagawa'
