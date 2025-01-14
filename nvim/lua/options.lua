@@ -4,8 +4,8 @@ Tabs = 4
 
 -- Global options
 -- -- Appearance
-Global.colors_name = 'vim'
-Global.adwaita_darker = true     -- for darker version
+Global.colors_name = 'adwaita'
+Global.adwaita_darker = false     -- for darker version
 Global.adwaita_transparent = true -- makes the background transparent
 Global.borderBGclean = true
 Global.noBG = true
