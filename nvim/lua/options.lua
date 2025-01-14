@@ -4,10 +4,11 @@ Tabs = 4
 
 -- Global options
 -- -- Appearance
-Global.colors_name = 'adwaita'
+Global.colors_name = 'vim'
 Global.adwaita_darker = true     -- for darker version
 Global.adwaita_transparent = true -- makes the background transparent
 Global.borderBGclean = true
+Global.noBG = true
 Global.have_nerd_font = true
 Global.netrw_banner = false
 Global.notes_mode = false
@@ -27,8 +28,8 @@ Option.shiftwidth = Tabs
 Option.tabstop = Tabs
 Option.softtabstop = Tabs
 Option.smartindent = true
-Option.spell = true
-Option.spelllang = "en_us"
+-- Option.spell = true
+-- Option.spelllang = "en_us"
 
 Option.syntax = "on"
 Option.wrap = false
