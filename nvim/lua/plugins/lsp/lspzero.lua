@@ -62,9 +62,9 @@ return {
             vim_item.kind = string.format('%s %s', kind_icons[vim_item.kind], vim_item.kind) -- This concatenates the icons with the name of the item kind
             -- Source
             vim_item.menu = ({
-              buffer = "[Buffer]",
+              buffer = "[BFR]",
               nvim_lsp = "[LSP]",
-              luasnip = "[LuaSnip]",
+              luasnip = "[SNP]",
               nvim_lua = "[Lua]",
               latex_symbols = "[LaTeX]",
             })[entry.source.name]
