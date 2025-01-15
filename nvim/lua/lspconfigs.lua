@@ -1,6 +1,10 @@
 local lsp_zero = require('lsp-zero')
 lsp_zero.set_sign_icons({ error = '', warn = '', hint = '⚑', info = '' })
 
+lsp_zero.html.setup({
+})
+
+
 -- INFO: This function became unusable
 -- so I am ditching it
 
