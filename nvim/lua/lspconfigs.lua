@@ -1,10 +1,6 @@
 local lsp_zero = require('lsp-zero')
 lsp_zero.set_sign_icons({ error = '', warn = '', hint = '⚑', info = '' })
 
-lsp_zero.html.setup({
-})
-
-
 -- INFO: This function became unusable
 -- so I am ditching it
 
@@ -26,15 +22,27 @@ lsp_zero.html.setup({
 
 -- vim.api.nvim_create_user_command("LspToggleDiagnostics", lspToggleDiagnostics, { nargs = 0 })
 
--- require('lspconfig').pylsp.setup({
-  -- settings = {
-    -- pylsp = {
-    --   pyflakes = { enabled = true },
-    --   pycodestyle = { enabled = true, ignore = { "E501" }, maxLineLength = 88 },
-    --   mccabe = { enabled = false },
-    --   autopep8 = { enabled = false },
-    --   jedi_symbols = { enabled = true, all_scopes = true },
-    --   mypy = { enabled = true }
-    -- }
-  -- }
--- })
+require('lspconfig').pylsp.setup({
+  settings = {
+    pylsp = {
+      pyflakes = { enabled = true },
+      pycodestyle = { enabled = true, ignore = { "E501" }, maxLineLength = 88 },
+      mccabe = { enabled = false },
+      autopep8 = { enabled = false },
+      jedi_symbols = { enabled = true, all_scopes = true },
+      mypy = { enabled = true }
+    }
+  }
+})
+
+require('lspconfig').html.setup({
+  settings = {
+    html = {
+      format = {
+        wrapLineLength = 80,
+        wrapAttributes = "force",
+      },
+      linkedEditing = true
+    }
+  }
+})
