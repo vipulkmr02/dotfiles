@@ -7,10 +7,10 @@ return { {
   dependencies = { 'nvim-tree/nvim-web-devicons' },
   opts = {
     sections = {
-      lualine_a = { 'mode', 'filetype' },
-      lualine_b = {  },
-      lualine_c = { 'diff', 'diagnostics' },
-      lualine_x = { 'selectioncount', 'tabnine' },
+      lualine_a = { 'filename' },
+      lualine_b = { 'diff', 'diagnostics' },
+      lualine_c = { 'filetype', 'tabnine' },
+      lualine_x = { 'selectioncount', },
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
     },

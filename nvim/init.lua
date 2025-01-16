@@ -3,7 +3,7 @@ Option = vim.opt
 Tabs = 4
 -- Global options
 -- Appearance
-Global.colors_name = 'github_dark'
+Global.colors_name = 'retrobox'
 Global.adwaita_darker = false     -- for darker version
 Global.adwaita_transparent = true -- makes the background transparent
 Global.borderBGclean = true
