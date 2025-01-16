@@ -26,8 +26,8 @@ Option.shiftwidth = Tabs
 Option.tabstop = Tabs
 Option.softtabstop = Tabs
 Option.smartindent = true
--- Option.spell = true
--- Option.spelllang = "en_us"
+Option.spell = true
+Option.spelllang = "en_us"
 
 Option.syntax = "on"
 Option.wrap = false
