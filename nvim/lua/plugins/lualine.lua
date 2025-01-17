@@ -9,8 +9,8 @@ return { {
     sections = {
       lualine_a = { 'filename' },
       lualine_b = { 'diff', 'diagnostics' },
-      lualine_c = { 'filetype' },
-      lualine_x = { 'selectioncount', 'tabnine' },
+      lualine_c = { },
+      lualine_x = { 'selectioncount', 'filetype' },
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
     },
