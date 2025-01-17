@@ -1,24 +1,23 @@
-
 -- Autocmds: keep all autocmds here
 
 vim.api.nvim_create_autocmd("FileType", {
-    pattern =  {"trouble" },
-    callback = function()
-      vim.o.relativenumber = true
-      vim.o.wrap = true
-    end,
+  pattern = { "trouble" },
+  callback = function()
+    vim.o.relativenumber = true
+    vim.o.wrap = true
+  end,
 })
 vim.api.nvim_create_autocmd("FileType", {
-    pattern =  {"netrw" },
-    callback = function()
-      vim.o.relativenumber = true
-    end,
+  pattern = { "netrw" },
+  callback = function()
+    vim.o.relativenumber = true
+  end,
 })
 vim.api.nvim_create_autocmd("FileType", {
-    pattern = { "html", "css", "json", "javascript", "lua", "markdown" },
-    callback = function()
-        vim.bo.tabstop = 2
-        vim.bo.shiftwidth = 2
-        vim.bo.expandtab = true
-    end,
+  pattern = { "html", "css", "json", "typescript*", "javascript*", "lua", "markdown" },
+  callback = function()
+    vim.bo.tabstop = 2
+    vim.bo.shiftwidth = 2
+    vim.bo.expandtab = true
+  end,
 })
