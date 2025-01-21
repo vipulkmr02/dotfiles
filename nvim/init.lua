@@ -3,7 +3,7 @@ Option = vim.opt
 Tabs = 4
 -- Global options
 -- Appearance
-Global.colors_name = 'retrobox'
+Global.colors_name = 'adwaita'
 Global.adwaita_darker = false     -- for darker version
 Global.adwaita_transparent = true -- makes the background transparent
 Global.borderBGclean = true
@@ -16,7 +16,7 @@ Global.mapleader = ' '
 Global.maplocalleader = ' '
 -- !! Global options
 
-Option.autochdir = true
+Option.autochdir = false
 Option.expandtab = true         -- 'expandtab' converts tabs to spaces
 Option.number = true
 Option.relativenumber = true
@@ -50,7 +50,7 @@ Option.updatetime = 1000
 
 Option.splitright = true
 Option.splitbelow = true
-Option.cmdheight = 0
+Option.cmdheight = 1
 Option.cmdwinheight = 5
 
 Option.list = true
