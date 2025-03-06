@@ -1,4 +1,4 @@
--- return {
+return {
 --   'nvimdev/dashboard-nvim',
 --   event = 'VimEnter',
 --   config = function()
@@ -22,9 +22,9 @@
 --   dependencies = { { 'nvim-tree/nvim-web-devicons' } }
 -- }
 
-return {
-    'goolord/alpha-nvim',
-    config = function ()
-        require'alpha'.setup(require'alpha.themes.dashboard'.config)
-    end
-};
+-- return {
+--     'goolord/alpha-nvim',
+--     config = function ()
+--         require'alpha'.setup(require'alpha.themes.dashboard'.config)
+--     end
+}

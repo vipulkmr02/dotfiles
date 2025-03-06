@@ -22,7 +22,8 @@ end
 vim.keymap.set('n', '<leader>fmn', ':lua NotesMode()<CR>', { silent = true })
 
 function EditConfig()
-  vim.cmd([[edit $MYNVIMRC]])
+  vim.cmd('cd ' .. vim.fn.stdpath('config'))
+  vim.cmd('edit init.lua')
 end
 
 vim.keymap.set('n', '<leader>fe', ':lua EditConfig()<CR>', { silent = true })
@@ -40,6 +41,7 @@ function SetThemeWT(color)
   if vim.g.borderBGclean then
     vim.cmd('hi FloatBorder guibg=None')
     vim.cmd('hi Float guibg=None')
+    vim.cmd('hi TelescopeBorder guibg=None')
     vim.cmd('hi TelescopeBorder guibg=None')
   end
   if vim.g.noBG then

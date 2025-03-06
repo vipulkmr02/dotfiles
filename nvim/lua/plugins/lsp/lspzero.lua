@@ -24,34 +24,35 @@ return {
     config = function()
       local cmp = require('cmp')
       local cmp_action = require('lsp-zero').cmp_action()
+      require('luasnip.loaders.from_vscode').lazy_load()
       require('luasnip.loaders.from_vscode').lazy_load({
-        paths = { vim.fn.stdpath('config') .. '/snippets/' }
+        paths = { os.getenv('HOME') .. "/.code-snippets" }
       })
       local kind_icons = {
-        Text = "",
-        Method = "󰆧",
+        Text = " ",
+        Method = "󰆧 ",
         Function = "󰊕",
-        Constructor = "",
-        Field = "󰇽",
+        Constructor = " ",
+        Field = "󰇽 ",
         Variable = "󰂡",
-        Class = "󰠱",
-        Interface = "",
-        Module = "",
-        Property = "󰜢",
-        Unit = "",
-        Value = "󰎠",
-        Enum = "",
-        Keyword = "󰌋",
-        Snippet = "",
-        Color = "󰏘",
+        Class = "󰠱 ",
+        Interface = " ",
+        Module = " ",
+        Property = "󰜢 ",
+        Unit = " ",
+        Value = "󰎠 ",
+        Enum = " ",
+        Keyword = "󰌋 ",
+        Snippet = " ",
+        Color = "󰏘 ",
         File = "󰈙",
-        Reference = "",
-        Folder = "󰉋",
-        EnumMember = "",
+        Reference = " ",
+        Folder = "󰉋 ",
+        EnumMember = " ",
         Constant = "󰏿",
-        Struct = "",
-        Event = "",
-        Operator = "󰆕",
+        Struct = " ",
+        Event = " ",
+        Operator = "󰆕 ",
         TypeParameter = "󰅲",
       }
 
@@ -72,6 +73,13 @@ return {
           end
         },
         enabled = function()
+          -- ignore these fileTypes
+          local ignoreFileTypes = { 'TelescopePrompt' }
+          for _, value in ipairs(ignoreFileTypes) do
+            if vim.api.nvim_buf_get_option(0, "filetype") == value then
+              return false
+            end
+          end
           -- disable completion in comments
           local context = require 'cmp.config.context'
           -- keep command mode completion enabled when cursor is in a comment
@@ -87,10 +95,10 @@ return {
           documentation = cmp.config.window.bordered(),
         },
         sources = cmp.config.sources({
-          { name = 'luasnip' },
           { name = 'nvim_lsp' },
-          -- { name = 'buffer' },
+          { name = 'buffer' },
           { name = 'path' },
+          { name = 'luasnip' },
         }),
         mapping = cmp.mapping.preset.insert({
           ['<Tab>'] = cmp_action.luasnip_supertab(),

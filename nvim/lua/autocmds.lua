@@ -21,3 +21,9 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.bo.expandtab = true
   end,
 })
+vim.api.nvim_create_autocmd("FileType", {
+  pattern =  "NvimTree",
+  callback = function()
+    vim.o.relativenumber = true
+  end,
+})

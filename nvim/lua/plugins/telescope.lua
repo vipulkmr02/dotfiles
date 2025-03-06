@@ -15,9 +15,6 @@ return {
         theme = "dropdown",
         no_ignore = true,
       },
-      lsp_document_symbols = {
-        theme = "dropdown",
-      }
     },
     extensions = {
       fzf = {

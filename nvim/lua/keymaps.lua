@@ -1,7 +1,7 @@
 local setMap = vim.keymap.set
 local opts = { noremap = true, silent = true }
 
-setMap({'n', 'v'}, '<Space>', '<Nop>')
+setMap({ 'n', 'v' }, '<Space>', '<Nop>')
 -- % EDITOR starts %
 setMap('n', '<leader>w', ':write<cr>', opts)
 setMap('n', '<leader>q', ':quit<cr>', opts)
@@ -14,10 +14,11 @@ setMap('n', '<leader>E', ':Ex<cr>', opts)
 setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
-setMap('n', '<leader>rnu', ':set rnu', opts)
 setMap('n', '<M-t>', ':term bash<CR>', opts)
 setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymap move selected block down & also re-indents them
 setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymap move selected block up & also re-indents them
+setMap({ 'n', 'v' }, '<M-j>', '0V"typ', opts)
+setMap({ 'n', 'v' }, '<M-k>', '0V"tykp', opts)
 -- % EDITOR ends %
 
 -- % SPLITS start %
@@ -77,3 +78,32 @@ setMap('n', '<leader>Gts', ':Gitsigns toggle_signs<cr>', opts)
 setMap('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 -- % GITSIGNS end %
 
+-- % DEBUG start %
+-- Following keymaps are referenced from
+-- dap-mappings section in neovim's help
+setMap('n', '<F5>', require('dap').continue, { desc = "[DBG] Continue" })
+setMap('n', '<F10>', require('dap').step_over, { desc = "[DBG] Step Over" })
+setMap('n', '<F11>', require('dap').step_into, { desc = "[DBG] Step Into" })
+setMap('n', '<F12>', require('dap').step_out, { desc = "[DBG] Step Out" })
+setMap('n', '<Leader>gb', require('dap').toggle_breakpoint, { desc = "[DBG] Toggle Breakpoint" })
+setMap('n', '<Leader>gl',
+  function()
+    require('dap').set_breakpoint(
+      nil, nil, vim.fn.input('Log point message: '
+      ))
+  end)
+setMap('n', '<Leader>gu', require('dapui').toggle)
+-- setMap('n', '<Leader>gU', require('dapui'))
+setMap('n', '<Leader>gr', require('dap').repl.open)
+setMap('n', '<Leader>gl', require('dap').run_last)
+setMap({ 'n', 'v' }, '<Leader>gh', require('dap.ui.widgets').hover)
+setMap({ 'n', 'v' }, '<Leader>gp', require('dap.ui.widgets').preview)
+setMap('n', '<Leader>gf', function()
+  local widgets = require('dap.ui.widgets')
+  widgets.centered_float(widgets.frames)
+end)
+setMap('n', '<Leader>gs', function()
+  local widgets = require('dap.ui.widgets')
+  widgets.centered_float(widgets.scopes)
+end)
+-- % DEBUG end %

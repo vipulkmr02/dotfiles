@@ -5,7 +5,9 @@ return {
       current_line_blame_opts = {
         delay = 10,
         virt_text_pos = 'right_align'
-      }
+      },
+      signcolumn = false,
+      numhl = true,
     }
   end
 }

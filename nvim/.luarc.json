@@ -4,7 +4,7 @@
     "lua/?.lua",
     "lua/?/init.lua"
   ],
-  "diagnostics.globals": ["vim"],
+  "diagnostics.globals": ["vim", "on_attach"],
   "workspace.checkThirdParty": false,
   "workspace.library": [
     "$VIMRUNTIME"
