@@ -12,3 +12,4 @@ hidden["vimrc"]=1
 hidden["tmux.conf"]=1
 dest["kitty"]=$CNFG
 dest["pacman.conf"]=$ETC
+dest["tmux"]=~/.tmux
