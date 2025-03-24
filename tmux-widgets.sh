@@ -12,20 +12,21 @@ battery() {
     else
         output+="󰁹 "
     fi
-    output+=$(acpi -b | awk 'NR==1{print $4}')
-    echo "${output:0:-1}"
+    batteryCapacity=$(acpi -b | awk 'NR==1{print $4}')
+    output+=$(printf "%02d" "$batteryCapacity")
+    echo "$output%"
 }
 
 mem() {
     icon=" "
     output=$(free | grep 'Mem:' | awk '{print ($3 / $2) * 100}')
-    echo "$icon${output:0:-2}%"
+    echo "$icon$(printf "%02.0f" "$output")"
 }
 
 cpu() {
     icon=" "
     output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')
-    echo "$icon$output%"
+    echo "$icon$(printf "%02.0f" "$output")"
 }
 
 # Driver Code
