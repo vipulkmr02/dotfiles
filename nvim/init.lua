@@ -15,7 +15,7 @@ Global.maplocalleader = ' '
 -- !! Global options
 
 Option.autochdir = false
-Option.expandtab = true -- 'expandtab' converts tabs to spaces
+Option.expandtab = true     -- 'expandtab' converts tabs to spaces
 Option.number = true
 Option.relativenumber = true
 Option.scrolloff = 4

@@ -6,6 +6,7 @@ return {
     require('bufferline').setup({
       options = {
         mode = 'tabs',
+        style_preset = require('bufferline').style_preset.minimal,
         always_show_bufferline = false,
         offsets = {
           {
