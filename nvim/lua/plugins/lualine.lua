@@ -22,7 +22,6 @@ return { {
       'lazy',
       'fzf',
       'fugitive',
-      'tabnine',
       'nvim-dap-ui'
     },
     options = {
