@@ -9,7 +9,7 @@ return { {
     sections = {
       lualine_a = { 'filename' },
       lualine_b = { 'diff', 'diagnostics' },
-      lualine_c = { },
+      lualine_c = { 'tabnine' },
       lualine_x = { 'selectioncount', 'filetype' },
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
@@ -22,6 +22,7 @@ return { {
       'lazy',
       'fzf',
       'fugitive',
+      'tabnine',
       'nvim-dap-ui'
     },
     options = {
