@@ -15,10 +15,18 @@ setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
 setMap('n', '<M-t>', ':term bash<CR>', opts)
-setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts) -- NOTE: this keymap move selected block down & also re-indents them
-setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts) -- NOTE: this keymap move selected block up & also re-indents them
+
+-- NOTE: this keymap move selected block down & also re-indents them
+setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts)
+
+-- NOTE: this keymap move selected block up & also re-indents them
+setMap('v', 'K', ':m \'<-2<CR>gv=gv', opts)
+
 setMap({ 'n', 'v' }, '<M-j>', '0V"typ', opts)
 setMap({ 'n', 'v' }, '<M-k>', '0V"tykp', opts)
+
+-- NOTE: this keymap switches to the last file
+setMap({'n'}, '<M-l>', '<C-^>', opts)
 -- % EDITOR ends %
 
 -- % SPLITS start %
