@@ -1,3 +1,5 @@
+#!/usr/bin/env bash
+
 # TMUX widgets.sh file
 
 # This script takes a bunch of widgets as command line
