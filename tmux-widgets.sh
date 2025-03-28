@@ -25,6 +25,12 @@ mem() {
     echo "$icon$(printf "%02.0f" "$output")"
 }
 
+download() {
+    icon="I "
+    output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')
+    echo "$icon$(printf "%02.0f" "$output")"
+}
+
 cpu() {
     icon=" "
     output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')

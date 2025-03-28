@@ -1,8 +1,0 @@
-{
-    "first": {
-        "prefix": "log",
-        "body": [
-            "console.log('${TM_SELECTED_TEXT}')"
-        ]
-    }
-}
