@@ -22,6 +22,13 @@ vim.api.nvim_create_autocmd("FileType", {
   end,
 })
 vim.api.nvim_create_autocmd("FileType", {
+  pattern =  "help",
+  callback = function()
+    vim.o.number = false
+    vim.o.relativenumber = false
+  end,
+})
+vim.api.nvim_create_autocmd("FileType", {
   pattern =  "NvimTree",
   callback = function()
     vim.o.relativenumber = true
