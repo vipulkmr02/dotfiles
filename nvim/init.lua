@@ -3,6 +3,7 @@ Option = vim.opt
 Tabs = 4
 -- Global options
 -- Appearance
+Global.copilot_no_tab_map = true
 Global.colorscheme = 'github_dark_default'
 Global.have_nerd_font = true
 Global.borderBGclean = true

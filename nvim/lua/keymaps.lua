@@ -26,7 +26,7 @@ setMap({ 'n', 'v' }, '<M-j>', '0V"typ', opts)
 setMap({ 'n', 'v' }, '<M-k>', '0V"tykp', opts)
 
 -- NOTE: this keymap switches to the last file
-setMap({'n'}, '<M-l>', '<C-^>', opts)
+setMap({ 'n' }, '<M-l>', '<C-^>', opts)
 -- % EDITOR ends %
 
 -- % SPLITS start %
@@ -115,3 +115,11 @@ setMap('n', '<Leader>gs', function()
   widgets.centered_float(widgets.scopes)
 end)
 -- % DEBUG end %
+
+
+-- % COPILOT start %
+vim.keymap.set('i', '<C-J>', 'copilot#Accept("\\<CR>")', {
+  expr = true,
+  replace_keycodes = false
+})
+-- % COPILOT end %
