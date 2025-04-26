@@ -95,10 +95,10 @@ return {
           documentation = cmp.config.window.bordered(),
         },
         sources = cmp.config.sources({
+          { name = 'luasnip' },
           { name = 'nvim_lsp' },
           { name = 'buffer' },
           { name = 'path' },
-          { name = 'luasnip' },
         }),
         mapping = cmp.mapping.preset.insert({
           ['<Tab>'] = cmp_action.luasnip_supertab(),
