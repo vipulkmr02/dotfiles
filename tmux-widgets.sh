@@ -37,11 +37,30 @@ cpu() {
     echo "$icon$(printf "%02.0f" "$output")"
 }
 
+random_emoji() {
+    emojis=(
+        "❤️" "😃" "💊" "🖕" "🦕" "🦖" "🖤" "😇" "🐯"
+        "🙃" "🐶" "😌" "🐵" "😍" "😗" "🐼" "🐮" "💾"
+        "🎤" "🎸" "🎻" "🎺" "🥪" "🍔" "🍕" "🎧" "😺"
+    )
+
+    # making sure that last emoji is not repeated
+    # by using RANDOM
+    last_emoji="${tmux_pane_last_emoji:-}"
+
+    while $last_emoji -eq "${emojis[random_index]}"; do
+        random_index=$((RANDOM % ${#emojis[@]}))
+    done
+    random_index=$((RANDOM % ${#emojis[@]}))
+
+    export tmux_pane_last_emoji="${emojis[random_index]}"
+    echo "${emojis[$random_index]}"
+}
+
 # Driver Code
 
 if [[ $# -eq 0 ]]; then
     echo "Usage: $0 <widget1> <widget2>... <widgetN>"
     exit 1
 fi
-
 $1
