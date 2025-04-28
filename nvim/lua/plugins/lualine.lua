@@ -2,15 +2,15 @@ local function total_lines()
   return vim.api.nvim_buf_line_count(0)
 end
 
-return { {
+return {
   'nvim-lualine/lualine.nvim',
   dependencies = { 'nvim-tree/nvim-web-devicons' },
   opts = {
     sections = {
       lualine_a = { 'filename' },
       lualine_b = { 'diff', 'diagnostics' },
-      lualine_c = { 'tabnine' },
-      lualine_x = { 'selectioncount', 'filetype' },
+      lualine_c = { 'tabnine' } ,
+      lualine_x = { 'selectioncount' , 'filetype'},
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
     },
@@ -42,4 +42,4 @@ return { {
       -- component_separators = { left = '│', right = '│' },
     }
   }
-} }
+}
