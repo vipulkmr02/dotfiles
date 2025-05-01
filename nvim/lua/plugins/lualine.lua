@@ -8,8 +8,8 @@ return {
   opts = {
     sections = {
       lualine_a = { 'filename' },
-      lualine_b = { 'diff', 'diagnostics' },
-      lualine_c = { 'tabnine' } ,
+      lualine_b = { 'diff', 'diagnostics' } ,
+      lualine_c = { 'aerial' },
       lualine_x = { 'selectioncount' , 'filetype'},
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
@@ -22,7 +22,8 @@ return {
       'lazy',
       'fzf',
       'fugitive',
-      'nvim-dap-ui'
+      'nvim-dap-ui',
+      'aerial'
     },
     options = {
       -- Circular
