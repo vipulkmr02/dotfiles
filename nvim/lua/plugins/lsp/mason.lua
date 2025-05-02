@@ -26,7 +26,7 @@ return {
           'jsonls',
           'emmet_ls',
           'bashls',
-          'pylsp',
+          'pyright',
           'typos_lsp'
         },
         automatic_installed = true,
