@@ -73,3 +73,4 @@ require('debugging')
 -- the most important thing in the world
 -- SetThemeWT(Global.colorscheme)
 vim.cmd('colorscheme ' .. Global.colorscheme)
+vim.cmd('Copilot disable')
