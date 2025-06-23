@@ -28,11 +28,11 @@ return {
     options = {
       -- Circular
       -- component_separators = { left = '|', right = '|' },
-      -- section_separators = { left = '', right = '' },
+      section_separators = { left = '', right = '' },
 
       -- Slanting
       -- component_separators = { left = '', right = '' },
-      section_separators = { left = '', right = '' },
+      -- section_separators = { left = '', right = '' },
 
       -- Pointed
       -- component_separators = { left = '', right = '' },
