@@ -35,12 +35,12 @@ return {
       -- section_separators = { left = '', right = '' },
 
       -- Pointed
-      -- component_separators = { left = '', right = '' },
-      -- section_separators = { left = '', right = '' },
+      component_separators = { left = '', right = '' },
+      section_separators = { left = '', right = '' },
 
       -- Simple
       -- component_separators = { left = '│', right = '│' },
-      component_separators = { left = '', right = '' },
+      -- component_separators = { left = '', right = '' },
       -- section_separators = { left = '', right = '' },
     }
   }
