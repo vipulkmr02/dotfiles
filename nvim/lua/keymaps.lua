@@ -87,7 +87,7 @@ setMap('n', '<leader>Gtn', ':Gitsigns toggle_numhl<cr>', opts)
 -- % GITSIGNS end %
 
 -- % NEOGIT start %
--- setMap('n', '<leader>n', ':Neogit')
+setMap('n', '<leader>n', ':Neogit<cr>')
 -- % NEOGIT end %
 
 -- % DEBUG start %
