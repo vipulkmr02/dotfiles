@@ -103,21 +103,23 @@ setMap('n', '<Leader>gl',
     require('dap').set_breakpoint(
       nil, nil, vim.fn.input('Log point message: '
       ))
-  end)
-setMap('n', '<Leader>gu', require('dapui').toggle)
+  end,
+  { desc = "[DBG] Set Log Point" }
+)
+setMap('n', '<Leader>gu', require('dapui').toggle, { desc = "[DBG] Toggle DAP UI" })
 -- setMap('n', '<Leader>gU', require('dapui'))
-setMap('n', '<Leader>gr', require('dap').repl.open)
-setMap('n', '<Leader>gl', require('dap').run_last)
-setMap({ 'n', 'v' }, '<Leader>gh', require('dap.ui.widgets').hover)
-setMap({ 'n', 'v' }, '<Leader>gp', require('dap.ui.widgets').preview)
+setMap('n', '<Leader>gr', require('dap').repl.open, { desc = "[DBG] Open DAP REPL" })
+setMap('n', '<Leader>grl', require('dap').run_last, { desc = "[DBG] Run Last Session" }) -- Corrected key to avoid conflict
+setMap({ 'n', 'v' }, '<Leader>gh', require('dap.ui.widgets').hover, { desc = "[DBG] Hover on Variable/Expression" })
+setMap({ 'n', 'v' }, '<Leader>gp', require('dap.ui.widgets').preview, { desc = "[DBG] Preview Variable" })
 setMap('n', '<Leader>gf', function()
   local widgets = require('dap.ui.widgets')
   widgets.centered_float(widgets.frames)
-end)
+end, { desc = "[DBG] Show Call Stack (Frames)" })
 setMap('n', '<Leader>gs', function()
   local widgets = require('dap.ui.widgets')
   widgets.centered_float(widgets.scopes)
-end)
+end, { desc = "[DBG] Show Scopes (Variables)" })
 -- % DEBUG end %
 
 

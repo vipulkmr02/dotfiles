@@ -12,14 +12,14 @@ return {
     dap.defaults.fallback.force_external_terminal = true
     vim.fn.sign_define('DapBreakpoint',
       {
-        text = ' ',
+        text = ' ',
         texthl = '',
         linehl = 'CursorLine',
         numhl = 'CursorLine'
       }
     )
     require('dapui').setup({
-      icons = { expanded = "▾", collapsed = "▸" },
+      icons = { expanded = " ", collapsed = " " },
       mappings = {
         open = "o",
         remove = "d",
