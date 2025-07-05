@@ -93,10 +93,10 @@ setMap('n', '<leader>n', ':Neogit<cr>')
 -- % DEBUG start %
 -- Following keymaps are referenced from
 -- dap-mappings section in neovim's help
-setMap('n', '<F5>', require('dap').continue, { desc = "[DBG] Continue" })
+setMap('n', '<F9>', require('dap').continue, { desc = "[DBG] Continue" })
 setMap('n', '<F10>', require('dap').step_over, { desc = "[DBG] Step Over" })
 setMap('n', '<F11>', require('dap').step_into, { desc = "[DBG] Step Into" })
-setMap('n', '<F12>', require('dap').step_out, { desc = "[DBG] Step Out" })
+setMap('n', '<S-F11>', require('dap').step_out, { desc = "[DBG] Step Out" })
 setMap('n', '<Leader>gb', require('dap').toggle_breakpoint, { desc = "[DBG] Toggle Breakpoint" })
 setMap('n', '<Leader>gl',
   function()
