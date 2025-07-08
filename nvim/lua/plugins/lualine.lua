@@ -17,7 +17,7 @@ return {
   opts = {
     sections = {
       lualine_a = { 'filename' },
-      lualine_b = { caps_lock_indicator, 'diff', 'diagnostics' },
+      lualine_b = { 'diff', 'diagnostics' },
       lualine_c = { 'aerial' },
       lualine_x = { 'selectioncount', 'filetype' },
       lualine_y = { 'branch', 'lsp_progress' },
@@ -51,6 +51,10 @@ return {
       -- component_separators = { left = '│', right = '│' },
       component_separators = { left = '', right = '' },
       -- section_separators = { left = '', right = '' },
+
+      refresh = {
+        -- statusline = 500
+      }
     }
   }
 }
