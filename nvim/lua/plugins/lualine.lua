@@ -1,5 +1,14 @@
+-- Custom Lua components
 local function total_lines()
   return vim.api.nvim_buf_line_count(0)
+end
+
+local function caps_lock_indicator()
+  local output = vim.fn.system([[ sh ~/.tmux/widgets.sh caps_lock ]])
+  if vim.v.shell_error ~= 0 then
+    return [[-]], "Err EC: " .. vim.v.shell_error
+  end
+  return output:gsub("^%s*(.-)%s*$", "%1") == 'off' and [[-]] or [[^]]
 end
 
 return {
@@ -8,9 +17,9 @@ return {
   opts = {
     sections = {
       lualine_a = { 'filename' },
-      lualine_b = { 'diff', 'diagnostics' } ,
+      lualine_b = { caps_lock_indicator, 'diff', 'diagnostics' },
       lualine_c = { 'aerial' },
-      lualine_x = { 'selectioncount' , 'filetype'},
+      lualine_x = { 'selectioncount', 'filetype' },
       lualine_y = { 'branch', 'lsp_progress' },
       lualine_z = { 'location', total_lines }
     },
