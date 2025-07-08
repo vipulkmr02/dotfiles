@@ -25,12 +25,6 @@ mem() {
     echo "$icon$(printf "%02.0f" "$output")"
 }
 
-download() {
-    icon="I "
-    output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')
-    echo "$icon$(printf "%02.0f" "$output")"
-}
-
 cpu() {
     icon=" "
     output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')
@@ -57,10 +51,19 @@ random_emoji() {
     echo "${emojis[$random_index]}"
 }
 
+caps_lock() {
+    if xset q | grep "Caps Lock: *on" > /dev/null; then
+        echo "on"
+    else
+        echo "off"
+    fi
+}
+
 # Driver Code
 
 if [[ $# -eq 0 ]]; then
     echo "Usage: $0 <widget1> <widget2>... <widgetN>"
     exit 1
 fi
+
 $1
