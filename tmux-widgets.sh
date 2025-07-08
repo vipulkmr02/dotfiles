@@ -53,9 +53,7 @@ random_emoji() {
 
 caps_lock() {
     if xset q | grep "Caps Lock: *on" > /dev/null; then
-        echo "on"
-    else
-        echo "off"
+        echo "󰘲 "
     fi
 }
 
