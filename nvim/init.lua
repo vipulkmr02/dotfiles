@@ -4,7 +4,7 @@ Tabs = 4
 -- Global options
 -- Appearance
 Global.copilot_no_tab_map = true
-Global.colorscheme = 'pablo'
+Global.colorscheme = 'github_dark_colorblind'
 Global.adwaita_darker = true
 Global.have_nerd_font = true
 Global.borderBGclean = true
