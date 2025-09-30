@@ -69,7 +69,7 @@ require('keymaps')
 require('functions')
 require('autocmds')
 require('language-server')
-require('debugging')
+-- require('debugging')
 
 -- the most important thing in the world
 -- SetThemeWT(Global.colorscheme)
