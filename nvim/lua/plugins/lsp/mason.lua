@@ -32,7 +32,8 @@ return {
         automatic_installed = true,
         handlers = {
           function(server_name)
-            require('lspconfig')[server_name].setup({})
+            -- require('lspconfig')[server_name].setup({})
+            vim.lsp.enable(server_name)
           end,
         }
       })

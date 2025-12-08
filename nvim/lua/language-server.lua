@@ -1,4 +1,4 @@
-local nvim_lsp = require('lspconfig');
+-- local nvim_lsp = vim.lsp.config;
 local lsp_zero = require('lsp-zero')
 lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
 
@@ -23,7 +23,7 @@ lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
 
 -- vim.api.nvim_create_user_command("LspToggleDiagnostics", lspToggleDiagnostics, { nargs = 0 })
 
-require('lspconfig').pylsp.setup({
+vim.lsp['pylsp'].setup({
   settings = {
     pylsp = {
       pyflakes = { enabled = true },
@@ -36,7 +36,7 @@ require('lspconfig').pylsp.setup({
   }
 })
 
-require('lspconfig').html.setup({
+vim.lsp.config.html.setup({
   settings = {
     html = {
       format = {
@@ -48,14 +48,14 @@ require('lspconfig').html.setup({
   }
 })
 
-nvim_lsp.denols.setup {
+vim.lsp.config.denols.setup {
   on_attach = on_attach,
-  root_dir = nvim_lsp.util.root_pattern("deno.json", "deno.jsonc"),
+  root_dir = vim.lsp.config.util.root_pattern("deno.json", "deno.jsonc"),
 }
 
-nvim_lsp.ts_ls.setup {
+vim.lsp.config.ts_ls.setup {
   on_attach = on_attach,
-  root_dir = nvim_lsp.util.root_pattern("package.json"),
+  root_dir = vim.lsp.config.util.root_pattern("package.json"),
   single_file_support = false
 }
 
