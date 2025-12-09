@@ -1,6 +1,18 @@
 -- local nvim_lsp = vim.lsp.config;
 local lsp_zero = require('lsp-zero')
-lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
+
+-- code's changed
+-- lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
+
+lsp_zero.ui({
+  float_border = 'rounded',
+  sign_text = {
+    error = '',
+    warn = 'W',
+    hint = 'H',
+    info = 'I',
+  },
+})
 
 -- INFO: This function became unusable
 -- so I am ditching it
@@ -23,7 +35,7 @@ lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
 
 -- vim.api.nvim_create_user_command("LspToggleDiagnostics", lspToggleDiagnostics, { nargs = 0 })
 
-vim.lsp['pylsp'].setup({
+vim.lsp.config('pylsp', {
   settings = {
     pylsp = {
       pyflakes = { enabled = true },
@@ -36,7 +48,7 @@ vim.lsp['pylsp'].setup({
   }
 })
 
-vim.lsp.config.html.setup({
+vim.lsp.config('html', {
   settings = {
     html = {
       format = {
@@ -48,14 +60,19 @@ vim.lsp.config.html.setup({
   }
 })
 
-vim.lsp.config.denols.setup {
+vim.lsp.config('denols', {
   on_attach = on_attach,
-  root_dir = vim.lsp.config.util.root_pattern("deno.json", "deno.jsonc"),
-}
+  root_dir = function(bufnr, on_dir)
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(util.root_pattern("deno.json", "deno.jsonc")(fname))
+  end,
+})
 
-vim.lsp.config.ts_ls.setup {
+vim.lsp.config('ts_ls', {
   on_attach = on_attach,
-  root_dir = vim.lsp.config.util.root_pattern("package.json"),
+  root_dir = function(bufnr, on_dir)
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(util.root_pattern("package.json")(fname))
+  end,
   single_file_support = false
-}
-
+})
