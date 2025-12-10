@@ -7,6 +7,8 @@
 
 
 # Widgets
+
+# Shows the battery usage
 battery() {
     output=""
     if [[ $(acpi -b | awk 'NR==1{print $3}') = 'Charging,' ]]; then
@@ -19,23 +21,26 @@ battery() {
     echo "$output%"
 }
 
+# Shows the memory usage
 mem() {
     icon=" "
     output=$(free | grep 'Mem:' | awk '{print ($3 / $2) * 100}')
     echo "$icon$(printf "%02.0f" "$output")"
 }
 
+# Shows the CPU usage
 cpu() {
     icon=" "
     output=$(top -bn1 | grep 'Cpu(s)' | awk '{print $2 + $4 + $6 + $10 + $12 + $14 + $16 }')
     echo "$icon$(printf "%02.0f" "$output")"
 }
 
+# Shows random emoji out of a collection
 random_emoji() {
     emojis=(
         "❤️" "😃" "💊" "🖕" "🦕" "🦖" "🖤" "😇" "🐯"
         "🙃" "🐶" "😌" "🐵" "😍" "😗" "🐼" "🐮" "💾"
-        "🎤" "🎸" "🎻" "🎺" "🥪" "🍔" "🍕" "🎧" "😺"
+        "🎤" "🎸" "🎻" "🎺" "🥪" "🍔" "🍕" "🎧" "😺" "🥁"
     )
 
     # making sure that last emoji is not repeated
