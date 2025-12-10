@@ -127,7 +127,6 @@ return {
     config = function()
       vim.diagnostic.config({ update_in_insert = true })
       local lsp_zero = require('lsp-zero')
-
       -- lsp_attach is where you enable features that only work
       -- if there is a language server active in the file
       ---@diagnostic disable-next-line: unused-local
@@ -148,9 +147,14 @@ return {
       end
 
       lsp_zero.extend_lspconfig({
-        sign_text = true,
+        sign_text = {
+          error = '',
+          hint = '',
+          info = '',
+          warn = ''
+        },
         lsp_attach = lsp_attach,
-        capabilities = require('cmp_nvim_lsp').default_capabilities()
+        capabilities = require('cmp_nvim_lsp').default_capabilities(),
       })
     end
   },

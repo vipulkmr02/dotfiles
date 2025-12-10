@@ -2,17 +2,7 @@
 local lsp_zero = require('lsp-zero')
 
 -- code's changed
--- lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
-
-lsp_zero.ui({
-  float_border = 'rounded',
-  sign_text = {
-    error = '',
-    warn = 'W',
-    hint = 'H',
-    info = 'I',
-  },
-})
+lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
 
 -- INFO: This function became unusable
 -- so I am ditching it

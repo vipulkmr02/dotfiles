@@ -66,7 +66,7 @@ setMap('n', '<leader><F5>', ':UndotreeToggle<cr>', opts)
 -- % PLUGINS end %
 
 -- % TELESCOPE start %
--- setMap('n', '<leader>tf', ':Telescope find_files<cr>', opts)
+setMap('n', '<leader>tf', ':Telescope find_files<cr>', opts)
 setMap('n', '<leader>tg', ':Telescope live_grep<cr>', opts)
 setMap('n', '<leader>tb', ':Telescope buffers<cr>', opts)
 setMap('n', '<leader>ta', ':Telescope lsp_document_symbols<cr>', opts)
