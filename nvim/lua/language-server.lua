@@ -2,7 +2,7 @@
 local lsp_zero = require('lsp-zero')
 
 -- code's changed
-lsp_zero.set_sign_icons({ error = '', warn = '', hint = '', info = '' })
+lsp_zero.set_sign_icons({ error = '', warn = 'w', hint = 'h', info = 'i' })
 
 -- INFO: This function became unusable
 -- so I am ditching it
@@ -64,5 +64,5 @@ vim.lsp.config('ts_ls', {
     local fname = vim.api.nvim_buf_get_name(bufnr)
     on_dir(util.root_pattern("package.json")(fname))
   end,
-  single_file_support = false
+  single_file_support = true
 })
