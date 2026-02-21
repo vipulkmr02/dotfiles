@@ -50,6 +50,8 @@ vim.lsp.config('html', {
   }
 })
 
+local util = require('lspconfig.util')
+
 vim.lsp.config('denols', {
   on_attach = on_attach,
   root_dir = function(bufnr, on_dir)
