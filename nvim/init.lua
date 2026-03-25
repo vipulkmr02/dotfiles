@@ -4,7 +4,7 @@ Tabs = 4
 -- Global options
 -- Appearance
 Global.copilot_no_tab_map = true
-Global.colorscheme = 'github_dark_colorblind'
+Global.colorscheme = 'rose-pine'
 Global.adwaita_darker = true
 Global.have_nerd_font = true
 Global.borderBGclean = true
@@ -74,5 +74,5 @@ require('language-server')
 -- the most important thing in the world
 -- SetThemeWT(Global.colorscheme)
 vim.cmd('colorscheme ' .. Global.colorscheme)
-vim.cmd('Copilot disable')  -- forcefully keeping copilot disabled
+vim.cmd('Copilot disable')  -- forcefully disabling Copilot
 
