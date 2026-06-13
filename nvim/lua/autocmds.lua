@@ -1,14 +1,16 @@
 -- Autocmds: keep all autocmds here
 
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = { "trouble" },
+  pattern = { "trouble",  },
   callback = function()
     vim.o.relativenumber = true
     vim.o.wrap = true
   end,
 })
+
+-- AUTOCMD Description: show relative numbers
 vim.api.nvim_create_autocmd("FileType", {
-  pattern = { "netrw" },
+  pattern = { "netrw", "NvimTree" },
   callback = function()
     vim.o.relativenumber = true
   end,
