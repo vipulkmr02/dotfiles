@@ -11,10 +11,20 @@ setMap('n', '<leader>s', '<c-w>', opts)
 setMap('n', '<leader>r', ':so $MYNVIMRC<cr>', opts)
 setMap('n', '<leader>N', ':nohl<cr>', opts)
 setMap('n', '<leader>E', ':Ex<cr>', opts)
-setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
+setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
 setMap('n', '<M-t>', ':term bash<CR>', opts)
+
+
+-- NOTE: Copy paste keymaps for normal and visual mode
+setMap({ 'n', 'v', 'i' }, '<C-c>', '"+y', opts)
+setMap({ 'n', 'v', 'i' }, '<C-v>', '"+p', opts)
+
+-- NOTE: Copy paste keymaps for insert mode
+--
+setMap({ 'i' }, '<C-c>', '<Esc>"+yi', opts)
+setMap({ 'i' }, '<C-v>', '<Esc>"+pi', opts)
 
 -- NOTE: this keymap move selected block down & also re-indents them
 setMap('v', 'J', ':m \'>+1<CR>gv=gv', opts)
