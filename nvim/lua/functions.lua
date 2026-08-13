@@ -22,8 +22,12 @@ end
 vim.keymap.set('n', '<leader>fmn', ':lua NotesMode()<CR>', { silent = true })
 
 function EditConfig()
-  vim.cmd('cd ' .. vim.fn.stdpath('config'))
-  vim.cmd('edit init.lua')
+    local old_path = vim.fn.getcwd()
+    local config_path = vim.fn.stdpath("config")
+
+    vim.cmd("cd " .. config_path)
+    vim.cmd("edit init.lua")
+    vim.cmd("cd " .. old_path)
 end
 
 vim.keymap.set('n', '<leader>fe', ':lua EditConfig()<CR>', { silent = true })
