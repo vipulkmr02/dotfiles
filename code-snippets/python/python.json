@@ -1,0 +1,10 @@
+{
+  "hstart": {
+    "key": "headstart",
+    "prefix": "hstart",
+    "body": [
+      "if __name__ == \"__main__\":",
+      "\tprint(${1:\"Hello world\"})"
+    ]
+  }
+}
