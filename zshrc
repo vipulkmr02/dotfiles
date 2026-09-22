@@ -34,7 +34,6 @@ autoload -U compinit
 compinit
 zinit cdreplay -q
 # zsh-autosuggestions plugin
-zvm_bindkey vicmd '^ ' autosuggest-accept
 # fzf
 eval "$(fzf --zsh)"
 # zoxide
@@ -42,16 +41,18 @@ eval "$(zoxide init --cmd cd zsh)"
 # oh-my-posh
 # eval "$(oh-my-posh init zsh)"
 # starship prompt enable
-eval "$(starship init zsh)"
+[[ $STARSHIP_SESSION_KEY ]] || eval "$(starship init zsh)"
 
 # Aliases, Exports & Variables
 export KEYTIMEOUT=1
-export MANPAGER='moar'
+export MANPAGER=moor
+export PAGER=moor
 export ANDROID_HOME="$HOME/Android/Sdk"
 export ANDROID_SDK_ROOT=$ANDROID_HOME
 export ANDROID_USER_HOME="$HOME/.android"
 export NOTESPATH="$HOME/C8h11no2/notes"
 export VIZPATH="$HOME/C8h11no2/vizes"
+alias bm="figlet $1"
 alias finit="deno run -A -r https://fresh.deno.dev"
 alias ls='exa --icons=auto'
 alias l='ls -l'
@@ -62,7 +63,7 @@ alias g++d="g++ -o debug_me -g "
 alias hello="echo hello $@"
 alias get_size="du -d1 -h $1"
 alias v=nvim
-alias nd=node
+alias ggpush="git push origin HEAD"
 alias fl="head -n 1 $@"
 alias disks="lsblk -oNAME,LABEL,FSTYPE,SIZE,FSUSED"
 alias mntwin="sudo mount -t ntfs /dev/nvme0n1p5 /mnt/win10 -ouid=1000,gid=1000,mask=100"
@@ -83,6 +84,7 @@ alias pkg="sudo pacman"
 alias pkgy="sudo pacman --noconfirm"
 alias pkgI="sudo pacman --noconfirm -S"
 alias pkgS="sudo pacman --noconfirm -Ss"
+export GIT_PAGER=moor
 
 
 # Git ssh key handling
@@ -92,11 +94,44 @@ export LANG=en_US.UTF-8
 export LC_ALL=en_US.UTF-8
 alias pyserver="python -m http.server -d ."
 # source /usr/share/nvm/init-nvm.sh
-export OPENAI_API_KEY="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"
 alias n=npm
+
+# ZVM options
+export ZVM_KEYTIMEOUT=0
 
 
 # Functions
+# Load environment variables from a .env file
+
+loadenv() {
+  local env_file="${1:-.env}"
+
+  if [ -f "$env_file" ]; then
+    # 1. Filter out comments (#) and empty lines
+    # 2. Export each line
+    export $(grep -v '^#' "$env_file" | xargs)
+    echo "✅ Loaded environment variables from: $env_file"
+  else
+    echo "❌ Error: File '$env_file' not found."
+    return 1
+  fi
+}
+
+function manpy() {
+    python3 -c "help($1)"
+}
+
+function mwatch() {
+    iters=0;
+    while true;
+    do
+        echo $iters
+        clear
+        $0
+        iters+=1
+        sleep 1
+    done
+}
 
 function open_editor() {
   if [[ -n "$EDITOR" ]]; then
@@ -106,8 +141,7 @@ function open_editor() {
   fi
 }
 zvm_define_widget open_editor open_editor
-zvm_bindkey vicmd '\ee' open_editor
-zvm_bindkey viins '\ee' open_editor
+zvm_bindkey vicmd '^e' open_editor
 
 function git_discard_ssh_key() {
 	kill $SSH_AGENT_PID 
@@ -171,8 +205,57 @@ function _show_mirrors {
 	$MANPAGER /etc/pacman.d/chaotic-mirrorlist
 };alias sm=_show_mirrors;
 
+function _mount_arnold {
+    echo "Mounting Jurassic Park's directory"
+    sudo mount -t cifs //jurassicpark/home/arnold ~/Jurassic Park/arnold/ -o username=arnold,uid=$UID,gid=$GID
+    echo "Mounted"
+}
+
 # Completions
 # eval "$(ng completion script)"
 # eval "$(gh completion -s zsh)"
 # eval "$(oh-my-posh completion zsh)"
 eval "$(deno completions zsh)"
+
+
+# source ~/.sensetive
+
+# pnpm
+export PNPM_HOME="/home/ian/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
+
+
+# NC -> Nerd Character
+# NCf -> Nerd Character Flipped
+# NC2 -> Secondary Nerd Character
+
+# Circular bar
+# export NC=
+# export NCf=
+# export NC2=|
+# export NC2f=|
+# export NC2=
+# export NC2f=
+
+# Powerline bar
+# export NC=
+# export NCf=
+# export NC2=
+# export NC2f=
+
+# Slant bar
+export NC=
+export NCf=
+export NC2=
+export NC2f=
+
+# Clean Look
+# export NC=' '
+# export NCf=' '
+export NC2=
+export NC2f=
+

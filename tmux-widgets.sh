@@ -38,10 +38,8 @@ cpu() {
 # Shows random emoji out of a collection
 random_emoji() {
     emojis=(
-        "❤️" "😃" "💊" "🖕" "🦕" "🦖" "🖤" "😇" "🐯"
-        "🙃" "🐶" "😌" "🐵" "😍" "😗" "🐼" "🐮" "💾"
-        "🎤" "🎸" "🎻" "🎺" "🥪" "🍔" "🍕" "🎧" "😺" 
-        "🥁"
+        "❤️" "😃" "💊" "🦕" "🦖" "🖤" "😇" "🐯" "🙃" "🐶" "😌" "🐵" "😍" "😗"
+        "🐼" "🐮" "💾" "🎤" "🎸" "🎻" "🎺" "🥪" "🍔" "🍕" "🎧" "😺" "🥁"
     )
 
     # making sure that last emoji is not repeated
