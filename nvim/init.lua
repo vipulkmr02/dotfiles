@@ -59,7 +59,6 @@ Option.listchars = { tab = '» ', trail = '·', nbsp = '␣' }
 Option.linebreak = true
 
 Option.timeoutlen = 500
-Option.lazyredraw = true
 Option.fillchars = "eob:·"
 Option.laststatus = 3
 
@@ -72,8 +71,30 @@ require('autocmds')
 require('language-server')
 -- require('debugging')
 
+-- folds
+vim.opt.foldmethod = "expr"
+vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+
+-- Start files unfolded
+vim.opt.foldlevel = 99
+vim.opt.foldlevelstart = 99
+vim.opt.foldenable = true
+
+Option.completeopt = { "menu", "menuone", "noselect" }
+
+-- Don't let diagnostics/signs shift code horizontally
+Option.signcolumn = "yes"
+
+-- Faster CursorHold/plugin reactions
+Option.updatetime = 300     -- you currently have 1000
+
+-- Confirmation instead of failing when an operation needs attention
+Option.confirm = true
+
+-- Show mode
+Option.showmode = false
+
 -- the most important thing in the world
 -- SetThemeWT(Global.colorscheme)
 vim.cmd('colorscheme ' .. Global.colorscheme)
 vim.cmd('Copilot disable')  -- forcefully disabling Copilot
-

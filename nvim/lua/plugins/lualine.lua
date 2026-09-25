@@ -16,7 +16,7 @@ return {
   dependencies = { 'nvim-tree/nvim-web-devicons' },
   opts = {
     sections = {
-      lualine_a = { 'filename' },
+      lualine_a = { 'mode', 'filename' },
       lualine_b = { 'diff', 'diagnostics' },
       lualine_c = { 'aerial' },
       lualine_x = { 'selectioncount', 'filetype' },
@@ -36,29 +36,25 @@ return {
     },
     options = {
       -- Circular
-      -- section_separators = { left = '', right = '' },
       -- component_separators = { left = '|', right = '|' },
+      -- section_separators = { left = '', right = '' },
 
       -- Slanting
-      -- section_separators = { left = '', right = '' },
-      -- component_separators = { left = '', right = '' },
+      component_separators = { left = '', right = '' },
+      section_separators = { left = '', right = '' },
 
       -- Powerline
-      -- section_separators = { left = '', right = '' },
       -- component_separators = { left = '', right = '' },
+      -- section_separators = { left = '', right = '' },
 
       -- Simple
-      -- component_separators = { left = '│', right = '│' },
-      -- section_separators = { left = '', right = '' },
       -- component_separators = { left = '', right = '' },
-
-      -- Use env vars
-      section_separators = { left = os.getenv("NC"), right = os.getenv("NCF") },
-      component_separators = { left = os.getenv("NC2"), right = os.getenv("NC2F") },
+      -- section_separators = { left = '', right = '' },
 
       refresh = {
         -- statusline = 500
       }
+
     }
   }
 }

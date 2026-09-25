@@ -1,5 +1,6 @@
 local setMap = vim.keymap.set
 local opts = { noremap = true, silent = true }
+local editorCommand = "Ex";
 
 setMap({ 'n', 'v' }, '<Space>', '<Nop>')
 -- % EDITOR starts %
@@ -10,7 +11,7 @@ setMap({ 'n', 'i', 'v' }, '<M-;>', '<ESC>', opts)
 setMap('n', '<leader>s', '<c-w>', opts)
 setMap('n', '<leader>r', ':so $MYNVIMRC<cr>', opts)
 setMap('n', '<leader>N', ':nohl<cr>', opts)
-setMap('n', '<leader>E', ':Ex<cr>', opts)
+setMap('n', '<leader>E', ':' .. editorCommand .. '<cr>', opts)
 setMap('n', '<M-.>', '<C-i>', opts)
 setMap('n', '<M-,>', '<C-o>', opts)
 setMap('n', '<leader>Y', '0vyp', opts)
