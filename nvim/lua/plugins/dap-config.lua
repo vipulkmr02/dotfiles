@@ -12,8 +12,6 @@ return {
     local dap = require('dap')
     local dapui = require('dapui')
 
-    dap.defaults.fallback.force_external_terminal = true
-
     vim.fn.sign_define('DapBreakpoint', {
       text = ' ',
       texthl = '',
