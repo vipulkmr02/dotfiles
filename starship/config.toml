@@ -1,0 +1,11 @@
+# ~/.config/starship.toml
+
+# Use custom format
+format = '$character'
+scan_timeout = 10
+
+# Disable the blank line at the start of the prompt
+add_newline = false
+
+# Right prompt
+right_format = '$all'
